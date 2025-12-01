@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+streamlit
+requests
+google-api-python-client
+langchain
+langchain-ollama
