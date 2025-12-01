@@ -9,7 +9,7 @@ from googleapiclient.errors import HttpError
 from langchain_ollama import OllamaLLM
 
 # ---------------- CONFIG ----------------
-YOUTUBE_API_KEY = "AIzaSyCBtX2AIt6qDsTiRJui9-8u1DoIQi_QWnU"
+# YOUTUBE_API_KEY = "AIzaSyCBtX2AIt6qDsTiRJui9-8u1DoIQi_QWnU"
 OLLAMA_MODEL_NAME = "mistral"
 
 # Lazy initialization
